@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import './educore-base.css';
+
+html,
+body {
+  width: 100%;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* React Bootstrap on dark EduCore shell */
+.modal-content {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 16px !important;
+}
+
+.modal-header,
+.modal-footer {
+  border-color: var(--border) !important;
+}
+
+.modal-header .modal-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.modal .btn-close {
+  filter: invert(1) grayscale(1);
+  opacity: 0.7;
+}
+
+.form-label.sms-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text2);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-control.sms-control,
+.form-select.sms-control {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.form-control.sms-control:focus,
+.form-select.sms-control:focus {
+  background: var(--surface2);
+  border-color: var(--accent);
+  color: var(--text);
+  box-shadow: 0 0 0 0.15rem rgba(245, 197, 24, 0.2);
+}
+
+.form-select.sms-control option {
+  background: var(--surface2);
+  color: var(--text);
+}
+
+/* Keep EduCore buttons when using <Button> from react-bootstrap */
+.btn.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #000;
+}
+
+.btn.btn-primary:hover {
+  background: var(--accent2);
+  border-color: var(--accent2);
+  color: #000;
+}
+
+.btn.btn-secondary {
+  background: var(--surface2);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.btn.btn-secondary:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--surface2);
+}
+
+.btn.btn-success {
+  background: var(--success);
+  border-color: var(--success);
+}
+
+.btn.btn-danger {
+  background: var(--danger);
+  border-color: var(--danger);
+}
+
+.btn.btn-warning {
+  background: var(--warning);
+  border-color: var(--warning);
+  color: #000;
+}
+
+/* Certificate / ID card preview modals */
+.cert-modal-body {
+  max-height: min(85vh, 900px);
+  overflow-y: auto;
+}
+
+.modal-dialog.id-card-modal-dialog {
+  max-width: 400px;
+}
